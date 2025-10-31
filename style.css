@@ -1,0 +1,247 @@
+body {
+  min-height: 100vh;
+  background: #ffe7e0;
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.kutija {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.g-tekst {
+  font-size: 8vw;
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin: 0;
+  color: #222;
+}
+
+.d-tekst {
+  font-size: 1.7vw;
+  margin: 25px 0 40px 0;
+  color: #6c6c6c;
+}
+
+.info {
+  font-size: 0.9vw;
+  color: #222;
+  letter-spacing: 2px;
+}
+
+.glavni-sadržaj {
+  display: flex;
+  min-height: 100vh;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1400px;
+  margin: 60px auto;
+  gap: 40px;
+  padding: 0 30px;
+}
+
+.lijevo {
+  flex: 2;
+}
+
+.lijevo h1 {
+  font-size: 4vw;
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 24px;
+}
+
+.lijevo p {
+  font-size: 1.2vw;
+  color: #1d1d1d;
+  margin-top: 0;
+  margin-bottom: 18px;
+}
+
+.lijevo .sivo {
+  color: #878787;
+  font-size: 1.1vw;
+}
+
+.info-kutija {
+  flex: 1.2;
+  background: #fff;
+  border: 4px solid #181818;
+  padding: 38px 40px;
+  box-sizing: border-box;
+  height: fit-content;
+}
+
+.info-kutija .etiketa {
+  display: block;
+  font-weight: 700;
+  color: #141414;
+  text-transform: uppercase;
+  font-size: 0.98vw;
+  margin-top: 20px;
+  margin-bottom: 7px;
+}
+
+.info-kutija .glavna-info {
+  display: block;
+  font-size: 2.1vw;
+  font-weight: 900;
+  color: #181818;
+  margin-bottom: 10px;
+}
+
+.glavne-osobine {
+  max-width: 1300px;
+  margin: 60px auto;
+  padding: 0 30px;
+  text-align: center;
+}
+
+.glavne-osobine h2 {
+  font-size: 2.5vw;
+  font-weight: 700;
+  margin-bottom: 50px;
+  color: #222;
+}
+
+.mreza-osobina {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: auto auto;
+  gap: 40px 60px; /* vertikalni i horizontalni razmak */
+}
+
+.stavka-osobine {
+  text-align: center;
+}
+
+.feature-border {
+  border: 4px solid #222;
+  padding: 25px 20px;
+  height: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 12px;
+}
+
+.broj-osobine {
+  font-size: 4vw;
+  font-weight: 900;
+  color: #222;
+}
+
+.naslov-osobine {
+  font-size: 1.5vw;
+  font-weight: 700;
+  margin: 0;
+}
+
+.opis-osobine {
+  font-size: 1vw;
+  color: #555;
+  margin: 0;
+}
+
+.marcel-kutija {
+  display: flex;
+  min-height: 100vh;
+  max-width: 1200px;
+  margin: 60px auto;
+  gap: 40px;
+  align-items: center;
+  padding: 0 30px;
+}
+
+.marcel-slika {
+  max-width: 500px;
+}
+
+.marcel-slika img {
+  border-radius: 8px;
+  max-height: 500px;
+  object-fit: cover;
+}
+
+.marcel-tekst {
+  flex: 1;
+}
+
+.marcel-tekst h2 {
+  font-size: 2.5vw;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.marcel-tekst .marcel-main-text {
+  font-size: 1.2vw;
+  color: #000;
+  margin-bottom: 15px;
+}
+
+.marcel-tekst .marcel-sub-text {
+  font-size: 1vw;
+  color: #666;
+}
+
+.fontana-kutija {
+  display: flex;
+  max-width: 1200px;
+  margin: 60px auto;
+  gap: 40px;
+  padding: 0 30px;
+  align-items: flex-start;
+}
+
+.fontana-text {
+  flex: 1;
+}
+
+.fontana-text h2 {
+  font-size: 2.5vw;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.fontana-text p {
+  font-size: 1.1vw;
+  color: #000;
+  margin-bottom: 18px;
+  line-height: 1.5;
+}
+
+.fontana-text .crveni-bar {
+  position: relative;
+  padding-left: 15px;
+  border-left: 6px solid #d02020; /* crveni bar sa leve strane */
+  font-size: 1vw;
+  color: #d02020;
+  font-style: italic;
+  margin-bottom: 0;
+}
+
+.fontana-slika img {
+  max-width: 100%;
+  height: auto;
+  max-height: 350px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex: 1;
+}
+
+.footer {
+  background-color: #222;
+  color: #eee;
+  text-align: center;
+  font-size: 1vw;
+  padding: 20px 10px;
+  margin-top: 60px;
+}
